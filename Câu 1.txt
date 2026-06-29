@@ -1,0 +1,5 @@
+Câu 1:
+
+        ➜  ~ sudo mkdir /root/baitap
+
+            +   Tạo thư mục baitap trong root home directory

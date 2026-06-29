@@ -1,0 +1,9 @@
+Câu 10:
+
+                su - user1
+                cat /root/baitap/dsuser
+
+                        +       Đăng nhập vào user1 và truy cập vào file dsuser
+                                -       Kết quả:    cat: /root/baitap/dsuser: Permission denied
+
+        Lí do: Chỉ khi có quyền root mới có thể truy cập (drwxr-x--- 2 root root)

@@ -1,0 +1,5 @@
+Câu 8:
+
+                chmod 640 /root/baitap/dsuser
+
+                        +       Đặt quyền cho dsuser: chủ sở hữu (owner) được phép đọc và ghi, thành viên nhóm chỉ được phép đọc, và người dùng khác không có bất kỳ quyền truy cập nào.

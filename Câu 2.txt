@@ -1,0 +1,18 @@
+Câu 2:
+
+        ➜  ~ cat /etc/passwd
+
+            +   Xem nội dung tập tin /etc/passwd
+                -   Kết quả:
+                    1  │ root:x:0:0::/root:/usr/bin/bash
+                    2 │ bin:x:1:1::/:/usr/bin/nologin
+                    ...
+                    35 │ gluster:x:951:951:GlusterFS daemons:/var/run/gluster:/usr/bin/nologin
+                    36 │ libvirt-qemu:x:950:950:Libvirt QEMU user:/:/usr/bin/nologin
+                    37 │ rpc:x:32:32:Rpcbind Daemon:/var/lib/rpcbind:/usr/bin/nologin
+
+        ➜  ~ awk -F: '$3 == 100' /etc/passwd | wc -l
+
+            +   Xem có bao nhiêu người dùng có UID=100
+                -   Kết quả:
+                    0

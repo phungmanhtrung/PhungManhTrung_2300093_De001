@@ -1,0 +1,9 @@
+Câu 3:
+
+                ➜  ~ su
+
+                        +       Truy cập quyền root
+
+                ➜  ~ awk -F: '$3 == 100 && $4 == 100 {print $1}' /etc/passwd > /root/baitap/dsuser
+
+                        +       Ghi những người dùng có UID=100, GID=100 vào tập tin dsuser

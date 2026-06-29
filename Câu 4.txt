@@ -1,0 +1,18 @@
+Câu 4:
+
+            ➜  ~ cat /etc/group
+
+                +   Xem nội dung của /etc/group
+                    -   Kết quả:
+                        1 │ root:x:0:brltty,root
+                        2 │ sys:x:3:bin
+                        3 │ mem:x:8:
+                        ...
+                        71 │ dnsmasq:x:952:
+                        72 │ gluster:x:951:
+
+            ➜  ~ awk -F: '$3 < 1000' /etc/group | wc -l
+
+                +   Xem có có bao nhiêu nhóm do hệ thống tạo ra
+                    -   Kết quả:
+                        72

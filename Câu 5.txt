@@ -1,0 +1,11 @@
+Câu 5:
+
+            ➜  ~ su
+
+                +   Truy cập quyền root
+
+            ➜  ~ groupadd hocvien
+            ➜  ~ groupadd admin
+            ➜  ~ groupadd user
+
+                +   Tạo các nhóm: hocvien, admin, user

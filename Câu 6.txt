@@ -1,0 +1,18 @@
+Câu 6:
+
+            ➜  ~ su
+            ➜  ~ useradd -g hocvien hv1
+            ➜  ~ useradd -g hocvien hv2
+            ➜  ~ useradd -g hocvien hv3
+
+                +   Tạo người dùng hv1, hv2, hv3 trong nhóm hocvien
+
+            ➜  ~ useradd -g user user1
+            ➜  ~ useradd -g user user2
+
+                +   Tạo người dùng user1, user2 trong nhóm user
+
+            ➜  ~ echo "user1:123456" | chpasswd
+            ➜  ~ echo "user2:123456" | chpasswd
+
+                +   Đặt mật khẩu 123456 cho user1 và user2

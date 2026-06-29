@@ -1,0 +1,15 @@
+Câu 9:
+
+                touch test
+                ls -l test
+
+                    +   Tạo file test quyền:
+                        -   Kết quả:
+                            -rw-r----- 1 root root 0 Jun 29 08:42 test
+
+                mkdir testdir
+                ls -ld testdir
+
+                    +   Tạo folder test quyền:
+                        -   Kết quả:
+                            drwxr-x--- 2 root root 6 Jun 29 08:42 testdir

@@ -1,0 +1,9 @@
+Câu 7:
+
+                ➜  ~ userdel -r hv3
+
+                        +       Xóa người dùng hv3 trong nhóm hocvien
+                                -       Kết quả:
+                                        userdel: hv3 mail spool (/var/spool/mail/hv3) not found
+                                        userdel: hv3 home directory (/home/hv3) not found
+
